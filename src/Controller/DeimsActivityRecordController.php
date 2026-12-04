@@ -36,7 +36,6 @@ class DeimsActivityRecordController extends ControllerBase {
 		$information['attributes']['geographic']['boundaries'] = (!is_null($node->get('field_related_site')->entity)) ? (($node->get('field_related_site')->entity->field_boundaries->value)) : null;	
 		
 		$information['attributes']['availability']['digitally'] = (!is_null($node->get('field_data_available')->value)) ? (($node->get('field_data_available')->value == 1) ? true : false) : null;	
-		$information['attributes']['availability']['forEcopotential'] = (!is_null($node->get('field_data_available_ecopot')->value)) ? (($node->get('field_data_available_ecopot')->value == 1) ? true : false) : null;	
 		$information['attributes']['availability']['openData'] = (!is_null($node->get('field_open_data')->value)) ? (($node->get('field_open_data')->value == 1) ? true : false) : null;	
 		$information['attributes']['availability']['notes'] = $node->get('field_notes')->value;
 		$information['attributes']['availability']['source']['url'] = $DeimsFieldController->parseRegularField($node->get('field_url'), "url");
