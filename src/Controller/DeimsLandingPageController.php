@@ -20,7 +20,7 @@ class DeimsLandingPageController extends ControllerBase {
     
     $output_information['openapi'] = '3.0.0';
     $output_information['info']= json_decode(file_get_contents(__DIR__ . '/../json/info.json'));
-    //$output_information['servers'] = array(array("description"=>"Official DEIMS-SDR API","url"=>"https://deims.org/api"));
+    //$output_information['servers'] = array(array("description"=>"Official DEIMS API","url"=>"https://deims.org/api"));
 
     $definition_location = __DIR__ . '/../json/path/';
     $output_information['paths']['/sites'] = json_decode(file_get_contents($definition_location . 'site_list.json'));
@@ -38,7 +38,6 @@ class DeimsLandingPageController extends ControllerBase {
     $output_information['components']['schemas']['affiliationItem'] = json_decode(file_get_contents($definition_location . '/affiliation_item.json'));
     $output_information['components']['schemas']['recordList'] = json_decode(file_get_contents($definition_location . '/record_list.json'));
     $output_information['components']['schemas']['completeSiteRecord'] = json_decode(file_get_contents($definition_location . '/complete_site_record.json'));
-    $output_information['components']['schemas']['completeDatasetRecord'] = json_decode(file_get_contents($definition_location . '/complete_dataset_record.json'));
     $output_information['components']['schemas']['completeActivityRecord'] = json_decode(file_get_contents($definition_location . '/complete_activity_record.json'));
     $output_information['components']['schemas']['completeSensorRecord'] = json_decode(file_get_contents($definition_location . '/complete_sensor_record.json'));
     $output_information['components']['schemas']['completeLocationRecord'] = json_decode(file_get_contents($definition_location . '/complete_location_record.json'));
